@@ -1,0 +1,20 @@
+name: chain_of_thought_reasoning
+description: Solve a problem step-by-step using chain-of-thought reasoning
+input_variables:
+  - question
+template: >
+  Solve the following problem step by step.
+
+  Question: {{ question }}
+
+  <reasoning>
+  Let's think through this carefully.
+  Step 1: Understand the problem.
+  Step 2: Break down the components.
+  Step 3: Work through each component.
+  Step 4: Combine the results.
+  </reasoning>
+
+  <final_answer>
+  Based on the reasoning above, the answer is:
+  </final_answer>

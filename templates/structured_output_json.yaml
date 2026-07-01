@@ -1,0 +1,18 @@
+name: structured_output_json
+description: Extract structured information from text and return as JSON
+input_variables:
+  - text
+  - schema_description
+template: >
+  Extract the following information from the provided text and return it as a JSON object.
+
+  Schema:
+  {{ schema_description }}
+
+  Text:
+  "{{ text }}"
+
+  Respond with ONLY a valid JSON object matching the schema above. Do not include any additional text, explanation, or markdown formatting.
+
+  ```json
+  {

@@ -1,0 +1,24 @@
+name: chain_of_thought_math
+description: Solve a math word problem using explicit step-by-step reasoning
+input_variables:
+  - problem
+template: >
+  Solve this math word problem step by step.
+
+  Problem: {{ problem }}
+
+  Let's work through this methodically:
+
+  Step 1: Identify what is given and what we need to find.
+  Given:
+  Need to find:
+
+  Step 2: Write down the relevant formulas or relationships.
+
+  Step 3: Substitute the known values.
+
+  Step 4: Solve step by step.
+
+  Step 5: Verify the answer makes sense.
+
+  Final Answer:

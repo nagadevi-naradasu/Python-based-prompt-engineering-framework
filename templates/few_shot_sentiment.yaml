@@ -1,0 +1,15 @@
+name: few_shot_sentiment
+description: Classify text sentiment using few-shot examples
+input_variables:
+  - examples
+  - target_text
+template: >
+  Identify the sentiment of the following text (Positive, Negative, or Neutral).
+
+  {% for example in examples %}
+  Text: "{{ example.text }}"
+  Sentiment: {{ example.sentiment }}
+
+  {% endfor %}
+  Text: "{{ target_text }}"
+  Sentiment:

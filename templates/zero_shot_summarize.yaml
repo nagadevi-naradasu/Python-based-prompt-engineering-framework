@@ -1,0 +1,13 @@
+name: zero_shot_summarize
+description: Summarize a given article or passage in a single paragraph
+input_variables:
+  - article
+  - max_words
+template: >
+  Summarize the following article in at most {{ max_words }} words.
+  Capture only the key points and main idea.
+
+  Article:
+  {{ article }}
+
+  Summary:

@@ -1,0 +1,23 @@
+name: structured_output_entity
+description: Extract named entities from text in a structured JSON format
+input_variables:
+  - document
+template: >
+  Extract all named entities from the document below. Return the result as a valid JSON array of objects.
+
+  Each object must have the following keys:
+  - "entity": the extracted entity text
+  - "type": the entity type (Person, Organization, Location, Date, Product, Other)
+  - "context": a short snippet of surrounding text for disambiguation
+
+  Document:
+  {{ document }}
+
+  Response (JSON only):
+  [
+    {
+      "entity": "Example Entity",
+      "type": "Person",
+      "context": "surrounding text here"
+    }
+  ]

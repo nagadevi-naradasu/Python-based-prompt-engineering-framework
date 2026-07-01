@@ -1,0 +1,17 @@
+name: few_shot_translate
+description: Translate text from source to target language using few-shot examples
+input_variables:
+  - examples
+  - source_lang
+  - target_lang
+  - target_text
+template: >
+  Translate the following {{ source_lang }} text to {{ target_lang }}.
+
+  {% for example in examples %}
+  {{ source_lang }}: "{{ example.source }}"
+  {{ target_lang }}: "{{ example.target }}"
+
+  {% endfor %}
+  {{ source_lang }}: "{{ target_text }}"
+  {{ target_lang }}:

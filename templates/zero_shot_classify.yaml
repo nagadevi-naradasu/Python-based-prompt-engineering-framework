@@ -1,0 +1,11 @@
+name: zero_shot_classify
+description: Classify a piece of text into a given category without any examples
+input_variables:
+  - text
+  - categories
+template: >
+  Classify the following text into one of these categories: {{ categories }}.
+
+  Text: "{{ text }}"
+
+  Category:
